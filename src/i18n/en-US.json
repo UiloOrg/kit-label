@@ -1,0 +1,10 @@
+{
+  "meta.title": "Label",
+  "meta.description": "Label for a form field.",
+  "props.text": "Label text.",
+  "props.htmlFor": "Associated control id.",
+  "props.required": "Whether required.",
+  "props.size": "Text size.",
+  "slots.default": "Label content.",
+  "examples.BasicDemo": "Basic usage"
+}
