@@ -6,7 +6,6 @@ Label for a form field.
 
 - Category：Form
 - Since：0.1.0
-- Docs：[label](../../../docs/en/components/label.md)
 
 ## Install
 
@@ -38,17 +37,17 @@ const id = 'demo-name';
 
 ### Props
 
-| Prop        | Type        | Default | Description            |
-| ----------- | ----------- | ------- | ---------------------- |
-| `text?`     | `string`    | `—`     | Label text.            |
-| `htmlFor?`  | `string`    | `—`     | Associated control id. |
-| `required?` | `boolean`   | `false` | Whether required.      |
-| `size?`     | `LabelSize` | `'md'`  | Text size.             |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text?` | `string` | `—` | Label text. |
+| `htmlFor?` | `string` | `—` | Associated control id. |
+| `required?` | `boolean` | `false` | Whether required. |
+| `size?` | `LabelSize` | `'md'` | Text size. |
 
 ### Slots
 
-| Slot      | Description    |
-| --------- | -------------- |
+| Slot | Description |
+| --- | --- |
 | `default` | Label content. |
 
 ## Examples
