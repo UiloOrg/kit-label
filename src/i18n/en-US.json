@@ -6,5 +6,6 @@
   "props.required": "Whether required.",
   "props.size": "Text size.",
   "slots.default": "Label content.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Association and custom content"
 }

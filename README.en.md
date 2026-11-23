@@ -6,17 +6,12 @@ Label for a form field.
 
 - Category：Form
 - Since：0.1.0
+- Repository：[UiloOrg/kit-label](https://github.com/UiloOrg/kit-label)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-label
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-label/style.css';
 ```
 
 ## Usage
@@ -32,6 +27,11 @@ const id = 'demo-name';
   <ULabel :html-for="id" text="Name" required />
 </template>
 ```
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Label size
 
 ## API
 
@@ -49,7 +49,3 @@ const id = 'demo-name';
 | Slot      | Description    |
 | --------- | -------------- |
 | `default` | Label content. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage

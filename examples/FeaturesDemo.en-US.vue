@@ -1,0 +1,60 @@
+<script setup lang="ts">
+import { UIcon } from '@uilo/kit-icon';
+import { UInput } from '@uilo/kit-input';
+
+import { ULabel } from '@uilo/kit-label';
+</script>
+
+<template>
+  <div class="example-column">
+    <section class="demo-item">
+      <h3 class="demo-item__title">Default size</h3>
+      <div class="example-row">
+        <ULabel text="Small" size="sm" />
+        <ULabel text="Default" size="md" />
+        <ULabel text="Large" size="lg" />
+      </div>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Linked input</h3>
+      <ULabel html-for="label-input" text="Username" required />
+      <UInput id="label-input" placeholder="Clicking the label focuses this input" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Small size</h3>
+      <ULabel>
+        <UIcon name="user" size="sm" aria-hidden="true" />
+        Custom label content
+      </ULabel>
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.example-column {
+  display: grid;
+  gap: var(--uilo-space-3);
+  max-width: 420px;
+}
+
+.example-row {
+  display: flex;
+  align-items: center;
+  gap: var(--uilo-space-4);
+}
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>

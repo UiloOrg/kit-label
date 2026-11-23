@@ -6,17 +6,12 @@
 
 - 分类：表单
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-label](https://github.com/UiloOrg/kit-label)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-label
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-label/style.css';
 ```
 
 ## 使用
@@ -32,6 +27,11 @@ const id = 'demo-name';
   <ULabel :html-for="id" text="名称" required />
 </template>
 ```
+
+## 示例
+
+- `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：FeaturesDemo
 
 ## API
 
@@ -49,7 +49,3 @@ const id = 'demo-name';
 | 插槽      | 说明       |
 | --------- | ---------- |
 | `default` | 标签内容。 |
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
