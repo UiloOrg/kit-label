@@ -1,6 +1,8 @@
 # ULabel 标签
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-label/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 表单字段的说明标签。
 
@@ -31,7 +33,7 @@ const id = 'demo-name';
 ## 示例
 
 - `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：FeaturesDemo
+- `FeaturesDemo.vue`：关联与自定义内容
 
 ## API
 
@@ -46,6 +48,16 @@ const id = 'demo-name';
 
 ### 插槽
 
-| 插槽      | 说明       |
-| --------- | ---------- |
-| `default` | 标签内容。 |
+| 插槽      | 参数 | 说明       |
+| --------- | ---- | ---------- |
+| `default` | —    | 标签内容。 |
+
+### 类型定义
+
+#### `LabelSize`
+
+标签尺寸。
+
+```ts
+'sm' | 'md' | 'lg';
+```

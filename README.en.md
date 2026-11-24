@@ -1,6 +1,8 @@
 # ULabel Label
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-label/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Label for a form field.
 
@@ -31,7 +33,7 @@ const id = 'demo-name';
 ## Examples
 
 - `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Label size
+- `FeaturesDemo.en-US.vue`: Association and custom content
 
 ## API
 
@@ -46,6 +48,16 @@ const id = 'demo-name';
 
 ### Slots
 
-| Slot      | Description    |
-| --------- | -------------- |
-| `default` | Label content. |
+| Slot      | Payload | Description    |
+| --------- | ------- | -------------- |
+| `default` | —       | Label content. |
+
+### Type definitions
+
+#### `LabelSize`
+
+标签尺寸。
+
+```ts
+'sm' | 'md' | 'lg';
+```
