@@ -1,5 +1,8 @@
 <script lang="ts">
-/** 标签尺寸。 */
+/**
+ * 标签尺寸。
+ * @en Label size.
+ */
 export type LabelSize = 'sm' | 'md' | 'lg';
 
 /** 标签属性。 */
