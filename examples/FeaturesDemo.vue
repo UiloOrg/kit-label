@@ -21,7 +21,15 @@ import { ULabel } from '@uilo/kit-label';
       <UInput id="label-input" placeholder="点击标签会聚焦此输入框" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">小尺寸</h3>
+      <h3 class="demo-item__title">后缀与自定义必填标记</h3>
+      <ULabel text="邮箱" label-suffix="：" required required-mark="必填" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">禁用外观</h3>
+      <ULabel text="只读字段" disabled />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">自定义内容</h3>
       <ULabel>
         <UIcon name="user" size="sm" aria-hidden="true" />
         自定义标签内容

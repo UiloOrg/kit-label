@@ -1,5 +1,15 @@
 {
   "meta.title": "标签",
   "meta.description": "表单字段的说明标签。",
+  "props.text": "标签文本；使用默认插槽时忽略。",
+  "props.htmlFor": "关联的控件 id。",
+  "props.labelSuffix": "标签后缀，例如冒号。",
+  "props.required": "是否必填。",
+  "props.requiredMark": "必填标记文本。",
+  "props.disabled": "是否禁用外观。",
+  "props.id": "原生 id。",
+  "props.size": "文字尺寸。",
+  "slots.default": "标签内容。",
+  "examples.BasicDemo": "基础用法",
   "examples.FeaturesDemo": "关联与自定义内容"
 }

@@ -21,7 +21,15 @@ import { ULabel } from '@uilo/kit-label';
       <UInput id="label-input" placeholder="Clicking the label focuses this input" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">Small size</h3>
+      <h3 class="demo-item__title">Suffix and custom required mark</h3>
+      <ULabel text="Email" label-suffix=":" required required-mark="Required" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Disabled appearance</h3>
+      <ULabel text="Read-only field" disabled />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Custom content</h3>
       <ULabel>
         <UIcon name="user" size="sm" aria-hidden="true" />
         Custom label content

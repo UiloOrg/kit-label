@@ -11,11 +11,24 @@ export interface Props {
   text?: string;
   /** 关联的控件 id。 */
   htmlFor?: string;
+  /** 标签后缀，例如冒号。 */
+  labelSuffix?: string;
   /**
    * 是否必填。
    * @default false
    */
   required?: boolean;
+  /** 必填标记文本。
+   * @default '*'
+   */
+  requiredMark?: string;
+  /**
+   * 是否禁用外观。
+   * @default false
+   */
+  disabled?: boolean;
+  /** 原生 id。 */
+  id?: string;
   /**
    * 文字尺寸。
    * @default 'md'
@@ -35,16 +48,27 @@ import { useComponentSize } from '@uilo/kit-config';
 
 const props = withDefaults(defineProps<Props>(), {
   text: '',
+  htmlFor: '',
+  labelSuffix: '',
   required: false,
+  requiredMark: '*',
+  disabled: false,
+  id: undefined,
 });
 const size = useComponentSize(props, ['sm', 'md', 'lg']);
 defineSlots<Slots>();
 </script>
 
 <template>
-  <label class="u-label" :class="`u-label--${size}`" :for="htmlFor">
-    <slot>{{ text }}</slot>
-    <span v-if="required" class="u-label__required" aria-hidden="true">*</span>
+  <label
+    :id="id"
+    class="u-label"
+    :class="[`u-label--${size}`, { 'is-disabled': disabled }]"
+    :for="htmlFor || undefined"
+  >
+    <slot>{{ text }}</slot
+    >{{ labelSuffix
+    }}<span v-if="required" class="u-label__required" aria-hidden="true">{{ requiredMark }}</span>
   </label>
 </template>
 
@@ -67,6 +91,11 @@ defineSlots<Slots>();
 
 .u-label--lg {
   font-size: var(--uilo-font-size-14);
+}
+
+.u-label.is-disabled {
+  color: var(--uilo-color-text-muted);
+  cursor: not-allowed;
 }
 
 .u-label__required {

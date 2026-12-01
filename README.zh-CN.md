@@ -29,14 +29,27 @@ import { ULabel } from '@uilo/kit-label';
 
 ```vue
 <script setup lang="ts">
+import { UInput } from '@uilo/kit-input';
+
 import { ULabel } from '@uilo/kit-label';
 
 const id = 'demo-name';
 </script>
 
 <template>
-  <ULabel :html-for="id" text="名称" required />
+  <div class="example-column">
+    <ULabel :html-for="id" text="名称" label-suffix="：" required />
+    <UInput :id="id" placeholder="点击标签会聚焦此输入框" />
+  </div>
 </template>
+
+<style scoped>
+.example-column {
+  display: grid;
+  gap: var(--uilo-space-2);
+  max-width: 420px;
+}
+</style>
 ```
 
 ### 关联与自定义内容
@@ -65,7 +78,15 @@ import { ULabel } from '@uilo/kit-label';
       <UInput id="label-input" placeholder="点击标签会聚焦此输入框" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">小尺寸</h3>
+      <h3 class="demo-item__title">后缀与自定义必填标记</h3>
+      <ULabel text="邮箱" label-suffix="：" required required-mark="必填" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">禁用外观</h3>
+      <ULabel text="只读字段" disabled />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">自定义内容</h3>
       <ULabel>
         <UIcon name="user" size="sm" aria-hidden="true" />
         自定义标签内容
@@ -108,12 +129,16 @@ import { ULabel } from '@uilo/kit-label';
 
 ### 属性
 
-| 属性        | 类型        | 默认值  | 说明                           |
-| ----------- | ----------- | ------- | ------------------------------ |
-| `text?`     | `string`    | `—`     | 标签文本；使用默认插槽时忽略。 |
-| `htmlFor?`  | `string`    | `—`     | 关联的控件 id。                |
-| `required?` | `boolean`   | `false` | 是否必填。                     |
-| `size?`     | `LabelSize` | `'md'`  | 文字尺寸。                     |
+| 属性            | 类型        | 默认值  | 说明                           |
+| --------------- | ----------- | ------- | ------------------------------ |
+| `text?`         | `string`    | `—`     | 标签文本；使用默认插槽时忽略。 |
+| `htmlFor?`      | `string`    | `—`     | 关联的控件 id。                |
+| `labelSuffix?`  | `string`    | `—`     | 标签后缀，例如冒号。           |
+| `required?`     | `boolean`   | `false` | 是否必填。                     |
+| `requiredMark?` | `string`    | `'*'`   | 必填标记文本。                 |
+| `disabled?`     | `boolean`   | `false` | 是否禁用外观。                 |
+| `id?`           | `string`    | `—`     | 原生 id。                      |
+| `size?`         | `LabelSize` | `'md'`  | 文字尺寸。                     |
 
 ### 插槽
 

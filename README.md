@@ -29,14 +29,27 @@ import { ULabel } from '@uilo/kit-label';
 
 ```vue
 <script setup lang="ts">
+import { UInput } from '@uilo/kit-input';
+
 import { ULabel } from '@uilo/kit-label';
 
 const id = 'demo-name';
 </script>
 
 <template>
-  <ULabel :html-for="id" text="Name" required />
+  <div class="example-column">
+    <ULabel :html-for="id" text="Name" label-suffix=":" required />
+    <UInput :id="id" placeholder="Clicking the label focuses this input" />
+  </div>
 </template>
+
+<style scoped>
+.example-column {
+  display: grid;
+  gap: var(--uilo-space-2);
+  max-width: 420px;
+}
+</style>
 ```
 
 ### Association and custom content
@@ -65,7 +78,15 @@ import { ULabel } from '@uilo/kit-label';
       <UInput id="label-input" placeholder="Clicking the label focuses this input" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">Small size</h3>
+      <h3 class="demo-item__title">Suffix and custom required mark</h3>
+      <ULabel text="Email" label-suffix=":" required required-mark="Required" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Disabled appearance</h3>
+      <ULabel text="Read-only field" disabled />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Custom content</h3>
       <ULabel>
         <UIcon name="user" size="sm" aria-hidden="true" />
         Custom label content
@@ -108,12 +129,16 @@ import { ULabel } from '@uilo/kit-label';
 
 ### Props
 
-| Prop        | Type        | Default | Description            |
-| ----------- | ----------- | ------- | ---------------------- |
-| `text?`     | `string`    | `—`     | Label text.            |
-| `htmlFor?`  | `string`    | `—`     | Associated control id. |
-| `required?` | `boolean`   | `false` | Whether required.      |
-| `size?`     | `LabelSize` | `'md'`  | Text size.             |
+| Prop            | Type        | Default | Description                                 |
+| --------------- | ----------- | ------- | ------------------------------------------- |
+| `text?`         | `string`    | `—`     | Label text.                                 |
+| `htmlFor?`      | `string`    | `—`     | Associated control id.                      |
+| `labelSuffix?`  | `string`    | `—`     | Suffix appended to the label, e.g. a colon. |
+| `required?`     | `boolean`   | `false` | Whether required.                           |
+| `requiredMark?` | `string`    | `'*'`   | Text of the required marker.                |
+| `disabled?`     | `boolean`   | `false` | Whether the label looks disabled.           |
+| `id?`           | `string`    | `—`     | Native id.                                  |
+| `size?`         | `LabelSize` | `'md'`  | Text size.                                  |
 
 ### Slots
 
