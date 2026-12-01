@@ -7,6 +7,7 @@
   "props.required": "Whether required.",
   "props.requiredMark": "Text of the required marker.",
   "props.disabled": "Whether the label looks disabled.",
+  "props.invalid": "Whether the field is invalid.",
   "props.id": "Native id.",
   "props.size": "Text size.",
   "slots.default": "Label content.",

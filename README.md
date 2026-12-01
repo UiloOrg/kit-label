@@ -82,8 +82,11 @@ import { ULabel } from '@uilo/kit-label';
       <ULabel text="Email" label-suffix=":" required required-mark="Required" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">Disabled appearance</h3>
-      <ULabel text="Read-only field" disabled />
+      <h3 class="demo-item__title">Disabled and invalid states</h3>
+      <div class="example-row">
+        <ULabel text="Read-only field" disabled />
+        <ULabel text="Validation failed" invalid required />
+      </div>
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">Custom content</h3>
@@ -137,6 +140,7 @@ import { ULabel } from '@uilo/kit-label';
 | `required?`     | `boolean`   | `false` | Whether required.                           |
 | `requiredMark?` | `string`    | `'*'`   | Text of the required marker.                |
 | `disabled?`     | `boolean`   | `false` | Whether the label looks disabled.           |
+| `invalid?`      | `boolean`   | `false` | Whether the field is invalid.               |
 | `id?`           | `string`    | `—`     | Native id.                                  |
 | `size?`         | `LabelSize` | `'md'`  | Text size.                                  |
 

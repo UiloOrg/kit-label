@@ -7,6 +7,7 @@
   "props.required": "是否必填。",
   "props.requiredMark": "必填标记文本。",
   "props.disabled": "是否禁用外观。",
+  "props.invalid": "是否为无效状态。",
   "props.id": "原生 id。",
   "props.size": "文字尺寸。",
   "slots.default": "标签内容。",

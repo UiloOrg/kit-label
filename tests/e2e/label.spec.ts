@@ -18,7 +18,7 @@ test('label：关联输入、后缀、必填标记与禁用外观', async ({ pag
 
   const features = page.locator('#features');
   const labels = features.locator('.u-label');
-  await expect(labels).toHaveCount(7);
+  await expect(labels).toHaveCount(8);
   await expect(labels.nth(0)).toHaveText('小号');
   await expect(labels.nth(1)).toHaveText('默认');
   await expect(labels.nth(2)).toHaveText('大号');
@@ -35,6 +35,10 @@ test('label：关联输入、后缀、必填标记与禁用外观', async ({ pag
   await expect(disabled).toHaveText('只读字段');
   await expect(disabled).not.toHaveAttribute('for');
   await expect(disabled).toHaveCSS('cursor', 'not-allowed');
+
+  const invalid = features.locator('.u-label.is-invalid');
+  await expect(invalid).toHaveText('校验失败*');
+  await expect(invalid).toHaveCSS('color', /oklch|rgb/);
 
   const customContent = features.locator('.u-label').filter({ hasText: '自定义标签内容' });
   await expect(customContent.locator('svg')).toHaveCount(1);

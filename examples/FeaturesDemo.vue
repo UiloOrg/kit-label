@@ -25,8 +25,11 @@ import { ULabel } from '@uilo/kit-label';
       <ULabel text="邮箱" label-suffix="：" required required-mark="必填" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">禁用外观</h3>
-      <ULabel text="只读字段" disabled />
+      <h3 class="demo-item__title">禁用与无效状态</h3>
+      <div class="example-row">
+        <ULabel text="只读字段" disabled />
+        <ULabel text="校验失败" invalid required />
+      </div>
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">自定义内容</h3>

@@ -27,6 +27,12 @@ export interface Props {
    * @default false
    */
   disabled?: boolean;
+  /**
+   * 是否为无效状态。
+   * @en Whether the field is invalid.
+   * @default false
+   */
+  invalid?: boolean;
   /** 原生 id。 */
   id?: string;
   /**
@@ -53,6 +59,7 @@ const props = withDefaults(defineProps<Props>(), {
   required: false,
   requiredMark: '*',
   disabled: false,
+  invalid: false,
   id: undefined,
 });
 const size = useComponentSize(props, ['sm', 'md', 'lg']);
@@ -63,7 +70,7 @@ defineSlots<Slots>();
   <label
     :id="id"
     class="u-label"
-    :class="[`u-label--${size}`, { 'is-disabled': disabled }]"
+    :class="[`u-label--${size}`, { 'is-disabled': disabled, 'is-invalid': invalid }]"
     :for="htmlFor || undefined"
   >
     <slot>{{ text }}</slot
@@ -96,6 +103,10 @@ defineSlots<Slots>();
 .u-label.is-disabled {
   color: var(--uilo-color-text-muted);
   cursor: not-allowed;
+}
+
+.u-label.is-invalid {
+  color: var(--uilo-color-state-danger);
 }
 
 .u-label__required {

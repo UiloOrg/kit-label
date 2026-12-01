@@ -25,8 +25,11 @@ import { ULabel } from '@uilo/kit-label';
       <ULabel text="Email" label-suffix=":" required required-mark="Required" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">Disabled appearance</h3>
-      <ULabel text="Read-only field" disabled />
+      <h3 class="demo-item__title">Disabled and invalid states</h3>
+      <div class="example-row">
+        <ULabel text="Read-only field" disabled />
+        <ULabel text="Validation failed" invalid required />
+      </div>
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">Custom content</h3>

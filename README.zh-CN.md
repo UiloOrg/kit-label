@@ -82,8 +82,11 @@ import { ULabel } from '@uilo/kit-label';
       <ULabel text="邮箱" label-suffix="：" required required-mark="必填" />
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">禁用外观</h3>
-      <ULabel text="只读字段" disabled />
+      <h3 class="demo-item__title">禁用与无效状态</h3>
+      <div class="example-row">
+        <ULabel text="只读字段" disabled />
+        <ULabel text="校验失败" invalid required />
+      </div>
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">自定义内容</h3>
@@ -137,6 +140,7 @@ import { ULabel } from '@uilo/kit-label';
 | `required?`     | `boolean`   | `false` | 是否必填。                     |
 | `requiredMark?` | `string`    | `'*'`   | 必填标记文本。                 |
 | `disabled?`     | `boolean`   | `false` | 是否禁用外观。                 |
+| `invalid?`      | `boolean`   | `false` | 是否为无效状态。               |
 | `id?`           | `string`    | `—`     | 原生 id。                      |
 | `size?`         | `LabelSize` | `'md'`  | 文字尺寸。                     |
 

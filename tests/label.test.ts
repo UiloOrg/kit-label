@@ -37,4 +37,9 @@ describe('ULabel advanced', () => {
     expect(wrapper.classes()).toEqual(expect.arrayContaining(['u-label--lg', 'is-disabled']));
     expect(wrapper.attributes('for')).toBeUndefined();
   });
+
+  it('无效状态添加语义类', () => {
+    const wrapper = mount(ULabel, { props: { text: '名称', invalid: true } });
+    expect(wrapper.classes()).toContain('is-invalid');
+  });
 });
