@@ -134,9 +134,9 @@ import { ULabel } from '@uilo/kit-label';
 
 | Prop            | Type        | Default | Description                                 |
 | --------------- | ----------- | ------- | ------------------------------------------- |
-| `text?`         | `string`    | `—`     | Label text.                                 |
-| `htmlFor?`      | `string`    | `—`     | Associated control id.                      |
-| `labelSuffix?`  | `string`    | `—`     | Suffix appended to the label, e.g. a colon. |
+| `text?`         | `string`    | `''`    | Label text.                                 |
+| `htmlFor?`      | `string`    | `''`    | Associated control id.                      |
+| `labelSuffix?`  | `string`    | `''`    | Suffix appended to the label, e.g. a colon. |
 | `required?`     | `boolean`   | `false` | Whether required.                           |
 | `requiredMark?` | `string`    | `'*'`   | Text of the required marker.                |
 | `disabled?`     | `boolean`   | `false` | Whether the label looks disabled.           |

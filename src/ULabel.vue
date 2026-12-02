@@ -50,9 +50,9 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   text: '',
   htmlFor: '',
   labelSuffix: '',
@@ -62,7 +62,8 @@ const props = withDefaults(defineProps<Props>(), {
   invalid: false,
   id: undefined,
 });
-const size = useComponentSize(props, ['sm', 'md', 'lg']);
+const props = useComponentProps('ULabel', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'ULabel');
 defineSlots<Slots>();
 </script>
 
@@ -70,7 +71,7 @@ defineSlots<Slots>();
   <label
     :id="id"
     class="u-label"
-    :class="[`u-label--${size}`, { 'is-disabled': disabled, 'is-invalid': invalid }]"
+    :class="[`u-label--${resolvedSize}`, { 'is-disabled': disabled, 'is-invalid': invalid }]"
     :for="htmlFor || undefined"
   >
     <slot>{{ text }}</slot

@@ -134,9 +134,9 @@ import { ULabel } from '@uilo/kit-label';
 
 | 属性            | 类型        | 默认值  | 说明                           |
 | --------------- | ----------- | ------- | ------------------------------ |
-| `text?`         | `string`    | `—`     | 标签文本；使用默认插槽时忽略。 |
-| `htmlFor?`      | `string`    | `—`     | 关联的控件 id。                |
-| `labelSuffix?`  | `string`    | `—`     | 标签后缀，例如冒号。           |
+| `text?`         | `string`    | `''`    | 标签文本；使用默认插槽时忽略。 |
+| `htmlFor?`      | `string`    | `''`    | 关联的控件 id。                |
+| `labelSuffix?`  | `string`    | `''`    | 标签后缀，例如冒号。           |
 | `required?`     | `boolean`   | `false` | 是否必填。                     |
 | `requiredMark?` | `string`    | `'*'`   | 必填标记文本。                 |
 | `disabled?`     | `boolean`   | `false` | 是否禁用外观。                 |
