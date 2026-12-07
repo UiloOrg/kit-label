@@ -17,6 +17,6 @@ const id = 'demo-name';
 .example-column {
   display: grid;
   gap: var(--uilo-space-2);
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
 }
 </style>
