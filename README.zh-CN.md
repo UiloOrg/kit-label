@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # ULabel 标签
 
 [English](https://github.com/UiloOrg/kit-label/blob/main/README.md) | 简体中文
@@ -47,7 +54,7 @@ const id = 'demo-name';
 .example-column {
   display: grid;
   gap: var(--uilo-space-2);
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
 }
 </style>
 ```
@@ -102,7 +109,7 @@ import { ULabel } from '@uilo/kit-label';
 .example-column {
   display: grid;
   gap: var(--uilo-space-3);
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
 }
 
 .example-row {
