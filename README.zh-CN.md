@@ -16,7 +16,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-label](https://github.com/UiloOrg/kit-label)
-- 文档：[uilo.dev/zh-CN/components/label](https://uilo.dev/zh-CN/components/label)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/label](https://uiloorg.github.io/kit/zh-CN/components/label)
 
 ## 安装
 
