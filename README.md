@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-label/blob/main/README.z
 Label for a form field.
 
 - Category: Form
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-label](https://github.com/UiloOrg/kit-label)
 - Documentation: [uiloorg.github.io/kit/components/label](https://uiloorg.github.io/kit/components/label)
 
